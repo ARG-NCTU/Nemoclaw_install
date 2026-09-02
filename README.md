@@ -589,6 +589,7 @@ Choose [1]:
 ```text
 Local Ollama
 ```
+若沒有NVIDIA獨顯請選[1] (需先上網申請API key)
 
 依目前常見畫面輸入：
 
